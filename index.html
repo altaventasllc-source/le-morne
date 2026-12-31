@@ -8,14 +8,15 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
-.band{padding:28px max(5vw,16px)}.in{max-width:1040px;margin:auto}
-h1{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:6px 0 10px;text-wrap:balance}
+.band{padding:28px max(5vw,16px)}.in{max-width:760px;margin:auto}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.05;margin:6px 0 10px;text-wrap:balance}
 h2{font-size:24px;line-height:1.15;margin:0 0 6px}p{margin:0 0 12px;max-width:66ch}
 .soft{color:var(--soft)}.small{font-size:14px}
 .lag{background:var(--lag)}.sp{display:flex;flex-wrap:wrap;gap:8px}
 .sp button{min-height:44px;padding:6px 14px;border:2px solid var(--sea);border-radius:10px;background:none;color:inherit;font:500 15px Rubik,system-ui,sans-serif;cursor:pointer}.sp button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 #mods{display:grid;gap:8px;margin:12px 0}#mods div{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 74px;gap:10px;align-items:center;font-size:15px}#mods i{display:block;height:18px;border-radius:4px;background:var(--sea)}#mods .m{font-weight:700}#mods .m i{background:var(--hot)}
-#scene{display:block;width:100%;height:clamp(260px,44vw,420px)}
+#scene{display:block;width:100%;max-width:760px;height:auto;aspect-ratio:800/440;min-height:260px;margin:auto}
+@media(min-width:840px){#scene{border-radius:14px;margin-bottom:28px}}
 .kite{transition:transform .5s}
 .streak{stroke-dasharray:60 240;animation:blow var(--sp,4s) linear infinite}
 @keyframes blow{to{stroke-dashoffset:300}}
